@@ -1,4 +1,5 @@
 * **[Home](Home)**
+* [Meeting Notes](Meeting Notes) 
 * **High Level Concepts**
    * High level ideas and core concepts
 * **Notes and Open Questions**
