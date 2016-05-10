@@ -4,7 +4,7 @@ This is intended as a living document to serve as a detailed record of the work 
 
 Here, we will break down the all available material into the following categories:
 
-* **[Plans](Plans)** (active and completed tasks over the lifetime of the project)
+* **Plans** (active and completed tasks over the lifetime of the project)
 * **Concepts** (the underlying challenge problem)
 * **Analysis + programming** (technical elements of our solution: machines, code, *etc.*)
 * **Data** (raw, processed, output, *etc.*)
